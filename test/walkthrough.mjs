@@ -113,7 +113,7 @@ try {
   await open(); await put(base); await open(); await wait(800);
   // offline + update
   const before = errors.length; server.kill(); await wait(500); await open(); check('opens with no connection', (await js('return txt()')).includes('Rosie'));
-  check('icons and styles work offline', await js(`return getComputedStyle(document.querySelector('.button')).minHeight==='50px' && (await fetch('icons/icon-192.png')).ok`)); errors.length = before;
+  check('icons and styles work offline', await js(`return getComputedStyle(document.querySelector('.button')).minHeight==='50px' && (await fetch('icons/plate-192.png')).ok`)); errors.length = before;
   server = serve(); await wait(700);
   writeFileSync(site + '/app.js', readFileSync(site + '/app.js', 'utf8').replace("'All restaurants'", "'Every restaurant'").replace('All restaurants, nearest first', 'Every restaurant, nearest'));
   execSync('node tools/stamp.js', { cwd: site }); await open(); await wait(1500); await open(); s = await js('return txt()');

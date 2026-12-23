@@ -1,10 +1,10 @@
 // Keeps a copy of the app (not the notes) on the phone, so it opens with no signal.
 // VERSION is filled in by `npm run stamp`. Without a new one, phones never pick up changes.
-const VERSION = '1f960ea791';
+const VERSION = '8f02a4388a';
 const PREFIX = 'deja-chew-';
 const CACHE = PREFIX + VERSION;
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'logic.js', 'storage.js', 'location.js',
-  'manifest.json', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
+  'manifest.json', 'icons/plate-180.png', 'icons/plate-192.png', 'icons/plate-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE)

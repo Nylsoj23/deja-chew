@@ -200,7 +200,7 @@ function home() {
 }
 
 const welcome = () => h('section', { class: 'welcome' },
-  h('img', { src: 'icons/icon-192.png', alt: '', width: 96, height: 96 }),
+  h('img', { src: 'icons/plate-192.png', alt: '', width: 96, height: 96 }),
   h('h2', {}, 'Have we eaten this before?'),
   h('p', {}, 'Next time a dish is wonderful, or a real letdown, add the restaurant here. You’ll see your note when you come back.'));
 
@@ -208,7 +208,7 @@ function homeNotices() {
   const list = [];
   if (navigator.standalone === false) {
     list.push(h('p', { class: 'notice' }, h('strong', {}, 'Put Déjà Chew on your home screen first. '),
-      'Tap Share, then “Add to Home Screen,” and open it from its icon. Notes added here in Safari won’t show up there.'));
+      'Tap the lines at the left of Safari’s address bar, then Share, then “Add to Home Screen.” Open it from its icon. Notes added here in Safari won’t show up there.'));
   }
   if (loaded.status !== 'ok') {
     list.push(h('p', { class: 'notice' }, loaded.status === 'recovered'

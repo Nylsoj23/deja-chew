@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 120 120">
+  <defs><path id="thumb" d="M-32-6h8a4 4 0 0 1 4 4v35a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4V-2a4 4 0 0 1 4-4zM-14-5L1-34c1-2 3-3 5-2 5 2 7 7 6 12L9-9h18c6 0 10 5 9 11l-5 26c-1 5-5 9-11 9H-8a6 6 0 0 1-6-6z"/></defs>
+  <rect width="120" height="120" fill="#2c6e91"/>
+  <path d="M93.2 26.8A47 47 0 1 0 26.8 93.2z" fill="#fffaf0"/>
+  <path d="M26.8 93.2A47 47 0 0 0 93.2 26.8z" fill="#d5462c"/>
+  <path d="M112 8 8 112" stroke="#2c6e91" stroke-width="4"/>
+  <use href="#thumb" transform="translate(43 42) scale(.4)" fill="#2c6e91"/>
+  <use href="#thumb" transform="translate(77 78) rotate(180) scale(.4)" fill="#fffaf0"/>
+</svg>
