@@ -1,0 +1,8 @@
+# Private working notes: this repository is public
+CLAUDE.md
+DEVLOG.md
+PLAN.md
+.claude/
+.DS_Store
+*backup*.json
+*backup*.txt

@@ -1,0 +1,10 @@
+{
+  "name": "deja-chew",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "walkthrough": "node test/walkthrough.mjs",
+    "stamp": "node tools/stamp.js"
+  }
+}
